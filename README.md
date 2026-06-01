@@ -56,7 +56,7 @@
 | [bardina00@mail.ru](mailto:bardina00@mail.ru) | +7 (961) 751-32-16 | [@Paper_Page_3](https://t.me/Paper_Page_3) |
 
 🔗 **Профессиональные профили**:  
-- [hh.ru](https://hh.ru) — *[](https://ekaterinburg.hh.ru/resume/3fbb6a7bff07990a4a0039ed1f4a345634584b)]*  
+- [hh.ru](https://hh.ru) — *[[ссылка на резюме](https://ekaterinburg.hh.ru/applicant/resumes?hhtmFrom=main&hhtmFromLabel=header)]*  
 
 
 ---
